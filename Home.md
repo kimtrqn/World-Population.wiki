@@ -1,1 +1,1 @@
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fgithub.githubassets.com%2Fimages%2Fmodules%2Flogos_page%2FOctocat.png&imgrefurl=https%3A%2F%2Fgithub.com%2Flogos&tbnid=fLKD7QptF_vjyM&vet=12ahUKEwixi6G3h4bmAhWQgp4KHY9mCG4QMygCegUIARCDAg..i&docid=H8p6HHzcTglWAM&w=800&h=665&q=github%20logo&ved=2ahUKEwixi6G3h4bmAhWQgp4KHY9mCG4QMygCegUIARCDAg)Welcome to the World-Population wiki!
+![git](https://github.githubassets.com/images/modules/logos_page/Octocat.png)
