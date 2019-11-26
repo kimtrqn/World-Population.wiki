@@ -27,8 +27,7 @@ This project will be implemented with the following technologies:
 * Javascript for the logic
 * World Data Bank for population data
 * Webpack to bundle.js file
-* React/Redux for changing the state 
-* Globe API to display a spinning globe
+* ArcGis API for globe
 * HTML 5
 
 **Implementation Timeline**
